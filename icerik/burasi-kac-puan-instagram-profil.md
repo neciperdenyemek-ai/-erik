@@ -8,7 +8,26 @@ Burası Kaç Puan? | Mekan Puanı
 ## Kullanıcı adı
 burasikacpuan
 
-## Her şeyi puanlayan sayfa için bio (en güncel)
+## Kategori yazmadan bio (en güncel)
+
+### 1 · Önerilen
+📍 Gittik, denedik, puan verdik.
+⭐ Her yere tek soru: Burası kaç puan?
+🌍 Türkiye'den dünyaya
+👇 Sıradaki yeri sen seç
+
+### 2 · Merak uyandıran
+Nereye gidersek gidelim tek soru: 🤔
+Burası kaç puan?
+⭐ Puan videonun sonunda
+📩 Yer öner / işbirliği: DM
+
+### 3 · Kısa
+Gidiyoruz, deniyoruz, puanlıyoruz. ⭐
+Sen de söyle: Burası kaç puan?
+📩 İşbirliği: DM
+
+## Kategorili bio (eski)
 
 ### 1 · Örneklerle (önerilen)
 📍 Gittik, denedik, puan verdik.
