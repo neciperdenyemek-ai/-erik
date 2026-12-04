@@ -8,7 +8,27 @@ Burası Kaç Puan? | Mekan Puanı
 ## Kullanıcı adı
 burasikacpuan
 
-## Kategori yazmadan bio (en güncel)
+## Slogan: Çekim bizde, puanlama sizde (en güncel)
+
+Format: Videoda puan verilmez. Video "Kaç puan?" sorusuyla biter, puanı izleyici yorumlarda verir.
+
+### 1 · Önerilen
+🎥 Çekim bizde, puanlama sizde.
+📍 Her videoda yeni bir yer
+⭐ Kaç puan? Yorumlara yaz
+📩 İşbirliği: DM
+
+### 2 · Kısa
+Çekim bizde, puanlama sizde. ⭐
+Sen olsan kaç verirdin?
+👇 Puanını yorumlara bırak
+
+### 3 · Global
+🎥 Çekim bizde, puanlama sizde.
+🌍 Türkiye'den dünyaya
+👇 Sıradaki yeri sen seç
+
+## Kategori yazmadan bio
 
 ### 1 · Önerilen
 📍 Gittik, denedik, puan verdik.
