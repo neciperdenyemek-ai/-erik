@@ -1,12 +1,34 @@
 # Burası Kaç Puan? · Instagram profil metinleri
 
 ## Ad (Instagram aramada bu alana bakar, en fazla 30 karakter)
-Burası Kaç Puan? | Yemek
+Burası Kaç Puan? | Mekan Puanı
+
+(Sayfa her şeyi puanlıyor: yemek, oto yıkama, berber, otel, eğlence…)
 
 ## Kullanıcı adı
 burasikacpuan
 
-## Güncel bio seçenekleri (yüzsüz, ASMR hissi, puan formatı)
+## Her şeyi puanlayan sayfa için bio (en güncel)
+
+### 1 · Örneklerle (önerilen)
+📍 Gittik, denedik, puan verdik.
+🍔 Restoran · 🚗 Oto yıkama · 💈 Berber · 🏨 Otel
+⭐ Her yer için tek soru: Kaç puan?
+👇 Sıradaki yeri sen seç
+
+### 2 · Kategorilerle
+Her yere tek soru: Burası kaç puan? 🤔
+🍔 Yemek · 🚗 Araç · 💈 Bakım · 🏨 Tatil
+⭐ Fiyat · Kalite · Hizmet · Ortam /10
+📩 Yer öner / işbirliği: DM
+
+### 3 · Kısa
+Gidiyoruz, deniyoruz, puanlıyoruz. ⭐
+Restorandan oto yıkamacıya her yer.
+🌍 Türkiye'den dünyaya
+📩 İşbirliği: DM
+
+## Eski bio seçenekleri (sadece yemek için) (yüzsüz, ASMR hissi, puan formatı)
 
 ### A · Puan formatı öne çıkan (önerilen)
 📍 Gittik, yedik, puan verdik.
