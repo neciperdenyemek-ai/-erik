@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#E63B2E"/>
+  <g transform="translate(540,450)">
+    <path d="M0,390 C0,390 -230,130 -230,0 A230,230 0 1 1 230,0 C230,130 0,390 0,390 Z" fill="#FFFFFF"/>
+    <text x="0" y="112" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="330" fill="#E63B2E">?</text>
+  </g>
+</svg>

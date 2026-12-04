@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#FFF4E0"/>
+  <circle cx="540" cy="540" r="410" fill="none" stroke="#1A1A1A" stroke-width="36"/>
+  <text x="540" y="345" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="58" letter-spacing="6" fill="#1A1A1A">BURASI</text>
+  <text x="540" y="700" text-anchor="middle" font-family="Inter Display" font-weight="900" ><tspan font-size="400" fill="#E63B2E">?</tspan><tspan dx="12" font-size="220" fill="#1A1A1A">/10</tspan></text>
+  <text x="540" y="810" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="58" letter-spacing="6" fill="#1A1A1A">KAÇ PUAN</text>
+</svg>

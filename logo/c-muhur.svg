@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs><path id="ring" d="M160,540 A380,380 0 1 1 920,540 A380,380 0 1 1 160,540"/></defs>
+  <rect width="1080" height="1080" fill="#FFC83D"/>
+  <circle cx="540" cy="540" r="470" fill="none" stroke="#1A1A1A" stroke-width="18"/>
+  <circle cx="540" cy="540" r="335" fill="#1A1A1A"/>
+  <text font-family="Inter Display" font-weight="900" font-size="66" fill="#1A1A1A">
+    <textPath href="#ring" textLength="2350" lengthAdjust="spacing">BURASI KAÇ PUAN? ★ BURASI KAÇ PUAN? ★</textPath>
+  </text>
+  <text x="540" y="680" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="400" fill="#FFC83D">?</text>
+</svg>
