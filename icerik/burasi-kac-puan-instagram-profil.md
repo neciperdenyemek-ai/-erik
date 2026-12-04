@@ -6,7 +6,27 @@ Burası Kaç Puan? | Yemek
 ## Kullanıcı adı
 burasikacpuan
 
-## Bio seçenekleri (en fazla 150 karakter)
+## Güncel bio seçenekleri (yüzsüz, ASMR hissi, puan formatı)
+
+### A · Puan formatı öne çıkan (önerilen)
+📍 Gittik, yedik, puan verdik.
+🍔 Sokak lezzetleri & restoranlar
+⭐ Lezzet · Fiyat · Ortam · Servis /10
+🌍 Türkiye'den dünyaya
+
+### B · Ses hissi veren
+Her mekana tek soru: Burası kaç puan? 🤔
+🎧 Sesi aç, gerisini yemek anlatsın
+⭐ Her videonun sonunda puan
+📩 Mekan öner / işbirliği: DM
+
+### C · Kısa ve esprili
+Konuşmuyoruz, tadıyoruz. 😋
+📍 Sokak lezzetleri & restoranlar
+⭐ Puanı videonun sonunda
+👇 Sıradaki mekanı sen seç
+
+## İlk bio seçenekleri (en fazla 150 karakter)
 
 ### 1 · Sade ve net (önerilen)
 📍 Gittik, yedik, puan verdik.
